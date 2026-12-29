@@ -23,7 +23,7 @@
 ## Simplified HappyLighting / Triones BLE Protocol
 Distilled from `com.qh.blelight.a` / `a$d`:
 - **Link:** Unbonded BLE GATT (no pairing/PIN/AES required). Pace writes ~40 ms.
-- **Discovery prefixes:** `Triones`, `BRGlight`, `Light` (serial log prints all discovered devices when `RGB_TARGET_MAC` is unset).
+- **Discovery prefixes:** `Triones`, `BRGlight`, `Light`, `QHM` (serial log prints all discovered devices when `RGB_TARGET_MAC` is unset).
 - **Write:** Service `0000ffd5-0000-1000-8000-00805f9b34fb` → Char `0000ffd9-0000-1000-8000-00805f9b34fb` (`Write Without Response`).
 - **Notify:** Service `0000ffd0-0000-1000-8000-00805f9b34fb` → Char `0000ffd4-0000-1000-8000-00805f9b34fb` (CCCD `0x2902 = 01 00`).
 
@@ -45,7 +45,7 @@ Distilled from `com.qh.blelight.a` / `a$d`:
 - `data[6..8]` — Current brightness-scaled `R`, `G`, `B` (wire channel order configurable via `order_t`)
 - `data[9]` — `W` channel (unused on 3-channel RGB)
 
-> Note: The human-readable slugs for the 23 built-in modes (`0x25..0x38`, `0x61..0x63`) and `WIRE_SPEED_MAX = 31` follow standard Triones conventions and should be visually confirmed on the strip once connected.
+> Note: Verified `ORDER_RGB` (`RR GG BB`) on the KSIPZE `QHM-*` strip; `WIRE_SPEED_MAX = 31` follows standard Triones conventions.
 
 ## Hub Class A HTTP Contract
 All endpoints require `Authorization: Bearer <token>`:
