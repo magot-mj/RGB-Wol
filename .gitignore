@@ -1,0 +1,6 @@
+firmware/main/secrets.h
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig
+firmware/sdkconfig.old
+test/test_proto

@@ -1,0 +1,28 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "proto/proto.c"
+        "wol/wol.c"
+        "ble/rgb_ble.c"
+        "net/net.c"
+        "http/http.c"
+    INCLUDE_DIRS
+        "."
+        "proto"
+        "wol"
+        "ble"
+        "net"
+        "http"
+    REQUIRES
+        bt
+        nvs_flash
+        esp_timer
+        freertos
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_http_server
+        lwip
+        microlink
+        espressif__cjson
+)
