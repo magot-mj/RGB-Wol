@@ -18,7 +18,7 @@ Pure-C **ESP-IDF v6.1** firmware for a **Freenove ESP32-S3 N16R8** that controls
 ## Repository Layout
 
 ```text
-rgb/
+rgb-wol/
 ├── docs/
 │   └── PROTOCOL.md          # Simplified Triones BLE protocol & HTTP spec
 ├── firmware/
