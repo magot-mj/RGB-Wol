@@ -12,7 +12,7 @@
 - **Persistent BLE + `release_ble`:** Strip allows 1 active BLE GATT client at a time. ESP32 holds a persistent connection for instant control and exposes a `release_ble` trigger (disconnects and pauses reconnect for 5 minutes) if the phone app is ever needed.
 - **Config:** Gitignored `firmware/main/secrets.h` (template tracked in `secrets.example.h`).
 
-## Codecs & Firmware Layout (Option 2)
+## Codecs & Firmware Layout
 - `firmware/main/proto/` (`proto.h`, `proto.c`) — pure C99 frame encode/decode, channel-order remap, integer brightness/hue/speed math, hex helpers, 23-mode grouped metadata (`group`, `color`), and perceptual gamma 2.2 LUT (`gamma_encode`, `gamma_decode`).
 - `firmware/main/wol/` (`wol.h`, `wol.c`) — pure C99 MAC parser and 102-byte Wake-on-LAN magic packet builder.
 - `firmware/main/ble/` (`rgb_ble.h`, `rgb_ble.c`) — persistent NimBLE GATT client with gamma 2.2 correction applied at the wire boundary.

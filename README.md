@@ -21,6 +21,8 @@ Pure-C **ESP-IDF v6.1** firmware for a **Freenove ESP32-S3 N16R8** that controls
 rgb-wol/
 ├── docs/
 │   └── PROTOCOL.md          # Simplified Triones BLE protocol & HTTP spec
+├── scripts/
+│   └── pre-push             # Local pre-push hook (secret guard + host unit tests)
 ├── firmware/
 │   ├── components/          # microlink & wireguard_lwip (external/local)
 │   ├── sdkconfig.defaults   # DIO flash, NimBLE, PSRAM, 16 MB partition defaults
@@ -55,6 +57,14 @@ cp firmware/main/secrets.example.h firmware/main/secrets.h
 | `RGB_CHANNEL_ORDER` | `ORDER_RGB` (default), `ORDER_GRB`, `ORDER_BRG`, etc. |
 
 ## Testing & Building
+
+### Local Pre-Push Hook
+
+Install the tracked hook (`scripts/pre-push`, which blocks accidental `secrets.h` / `tskey-auth-` / private key pushes and runs host unit tests):
+
+```sh
+ln -sf ../../scripts/pre-push .git/hooks/pre-push
+```
 
 ### Host Unit Tests (`gcc`, no hardware needed)
 
