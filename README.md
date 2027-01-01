@@ -87,10 +87,10 @@ idf.py flash monitor        # exit monitor with Ctrl+]
 
 ## Hub Integration & WoL
 
-Register in Hub (`~/.local/share/hub/modules.d/rgb.json`):
+Register in Hub (`~/.local/share/hub/modules.d/rgb-wol.json`):
 
 ```sh
-hub ctl module add rgb \
+hub ctl module add rgb-wol \
   --url http://rgb.mgt.home/hub \
   --token "<HUB_BEARER_TOKEN>"
 ```

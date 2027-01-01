@@ -92,7 +92,7 @@ static esp_err_t handle_manifest(httpd_req_t *req) {
     return ESP_OK;
 
   cJSON *root = cJSON_CreateObject();
-  cJSON_AddStringToObject(root, "id", "rgb");
+  cJSON_AddStringToObject(root, "id", "rgb-wol");
   cJSON_AddStringToObject(root, "name", "Room Lights");
   cJSON_AddStringToObject(root, "group", "Room");
   cJSON *ents = cJSON_AddArrayToObject(root, "entities");

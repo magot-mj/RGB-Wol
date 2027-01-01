@@ -49,7 +49,7 @@ Distilled from `com.qh.blelight.a` / `a$d`:
 
 ## Hub Class A HTTP Contract
 All endpoints require `Authorization: Bearer <token>`:
-- `GET /hub/manifest` — Returns Hub `Manifest` JSON (`id: "rgb"`, `name: "Room Lights"`, `group: "Room"`):
+- `GET /hub/manifest` — Returns Hub `Manifest` JSON (`id: "rgb-wol"`, `name: "Room Lights"`, `group: "Room"`):
   - `power` (`bool`, `rw`, `prominence: "header"`)
   - `mode` (`enum`, `rw`, `prominence: "primary"` — grouped expanding pills: `Static | Fade | Pulse | Strobe | Jump` with per-option accent colors)
   - `color` (`string`, `format: "color"`, `rw`, `prominence: "primary"`, `visibleWhen: mode == "static"`)
