@@ -105,3 +105,4 @@ curl -X POST http://rgb.mgt.home/wol \
 ## Documentation
 
 - **[Protocol & Firmware Spec](docs/PROTOCOL.md)** — BLE GATT UUIDs, frame formats, gamma LUT, and Hub Class A manifest/state/command contract.
+- **[Roadmap](docs/ROADMAP.md)** — Shipped `v1.0.0` milestone and next-version plan.

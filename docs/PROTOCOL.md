@@ -1,5 +1,7 @@
 # RGB Strip Controller (`esp32-s3`) — Protocol & Design Spec
 
+**Status:** Finalized & Closed (`v1.0.0` — 2026-12-31)
+
 ## Target Hardware
 - **MCU:** Freenove ESP32-S3 N16R8 (`FNK0099K`, 16 MB Flash, 8 MB Octal PSRAM).
   - Flash mode must remain **DIO** (QIO conflicts with Octal PSRAM on ESP32-S3).
